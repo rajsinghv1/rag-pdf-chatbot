@@ -1,0 +1,35 @@
+# Environment
+.env
+myenv/
+venv/
+env/
+
+# Vector Store (auto-generated)
+faiss_index/
+
+# Uploaded PDFs
+uploads/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
