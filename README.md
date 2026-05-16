@@ -42,7 +42,7 @@ RAG-PDF-CHATBOT/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/rag-pdf-chatbot.git
+git clone https://github.com/rajsinghv1/rag-pdf-chatbot.git
 cd rag-pdf-chatbot
 ```
 
